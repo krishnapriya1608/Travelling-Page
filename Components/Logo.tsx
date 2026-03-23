@@ -14,7 +14,6 @@ export default function Newsletter() {
     return (
         <section className="py-20 px-6 md:px-16 max-w-7xl mx-auto overflow-visible">
 
-            {/* PARTNERS LOGO CLOUD */}
             <div className="flex flex-wrap justify-between items-center gap-10 mb-32">
                 {partners.map((brand, i) => (
                     <div

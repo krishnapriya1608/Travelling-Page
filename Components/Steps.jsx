@@ -1,4 +1,3 @@
-// components/BookingSteps.jsx
 import Image from "next/image";
 
 const steps = [
@@ -74,7 +73,6 @@ export default function BookingSteps() {
             <button className="text-[#4152CA] text-xl">❤️</button>
           </div>
 
-          {/* FLOATING "ONGOING" CARD */}
           <div className="absolute -right-20 top-1/2 bg-white rounded-2xl p-5 shadow-2xl flex gap-4 w-[250px] animate-bounce-slow">
             <div className="w-12 h-12 rounded-full overflow-hidden shrink-0">
               <img src="/romethumb.png" alt="Rome" className="w-full h-full object-cover" />

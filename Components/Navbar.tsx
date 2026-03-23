@@ -20,7 +20,6 @@ export default function Navbar() {
                 <span className="text-4xl font-bold text-[#181E4B] tracking-tight flex items-center">
                     Jad
                     <span className="relative flex">
-                        {/* The background circles behind the 'oo' */}
                         <div className="absolute me-1 inset-0 flex items-center -z-9 translate-y-1">
                             <div className="w-5 h-5 bg-[#F1A501] rounded-full"></div>
                             <div className="w-5 h-5 bg-[#F1A501] rounded-full -ml-1"></div>
@@ -30,7 +29,6 @@ export default function Navbar() {
                 </span>
             </div>
 
-            {/* MENU */}
             <ul className={`${karla.className} hidden md:flex ms-50 gap-8 text-gray-700 font-medium`}>
                 <li className="cursor-pointer hover:text-black">Destinations</li>
                 <li className="cursor-pointer hover:text-black">Hotels</li>
@@ -38,7 +36,6 @@ export default function Navbar() {
                 <li className="cursor-pointer hover:text-black">Bookings</li>
             </ul>
 
-            {/* RIGHT */}
             <div className={`flex ${karla.className}  items-center gap-6`}>
                 <button className="text-black">Login</button>
 

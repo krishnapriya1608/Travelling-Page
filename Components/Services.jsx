@@ -27,12 +27,10 @@ const services = [
 ];
 
 export default function Services() {
-  // Track the hovered index. Default to 1 (Best Flights) as per the design
   const [hoveredIndex, setHoveredIndex] = useState(1);
 
   return (
     <section className="relative py-20 px-10 overflow-hidden">
-      {/* DECORATIVE DOTS */}
       <div className="absolute top-10 right-10 opacity-40">
         <div className="grid grid-cols-4 gap-4">
           {[...Array(12)].map((_, i) => (
@@ -52,12 +50,9 @@ export default function Services() {
             key={i} 
             className="relative"
             onMouseEnter={() => setHoveredIndex(i)}
-            // Optional: Uncomment the line below if you want the red card to disappear when not hovering anything
-            // onMouseLeave={() => setHoveredIndex(null)} 
+           
           >
-            {/* DYNAMIC RED CARD BACKGROUND 
-                - Shows if the current index 'i' matches 'hoveredIndex'
-            */}
+            
             {hoveredIndex === i && (
               <div className="absolute -bottom-6 -left-6 w-24 h-24 bg-[#DF6951] rounded-tl-[30px] rounded-br-[10px] -z-10 animate-in fade-in zoom-in duration-300"></div>
             )}
