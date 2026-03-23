@@ -8,9 +8,11 @@ import Testimonials from "@/Components/Testimonials";
 import Logo from "@/Components/Logo";
 import Footer from "@/Components/Footer";
 
+
 export default function Home() {
   return (
     <div>
+      
       <div className="relative overflow-hidden">
         {/* THE CURVED BACKGROUND SHAPE */}
         <div
